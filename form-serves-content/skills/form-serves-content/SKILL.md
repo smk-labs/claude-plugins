@@ -5,6 +5,8 @@ description: Design data-led pages (track records, investor pages, reports, data
 
 # Form serves content
 
+For pages where facts must win trust. When the job is to be unforgettable, use the `showpiece` skill next to this one.
+
 **Goal:** a few serious readers (investors, CEOs, bazaar veterans) understand the record correctly and trust it. Trust comes from facts shown with craft, never from what we say about ourselves. It is marketing, but quiet.
 
 **The test:** every element, including motion, scroll and 3D, must make a fact clearer, truer or easier to remember. If it doesn't, cut it.
@@ -27,4 +29,4 @@ description: Design data-led pages (track records, investor pages, reports, data
 **Build:** plain HTML, CSS and SVG, CSS scroll-driven animations and a little JS. Add a library only if it saves real work.
 
 **See references fully.** One screenshot misses scroll steps and data that loads late. Walk the page like a reader:
-`node <this skill>/scripts/walk.mjs <url> <out-dir> [max-shots]` takes one screenshot per scroll step and saves contact sheets (`sheet*.jpg`), the visible text and the page controls. Read the sheets before you judge, and delete the folder when done. To learn how a feature is built, read its code, and keep evidence apart from guesses (the REA habit: github.com/morluto/rea).
+`node <this skill>/scripts/walk.mjs <url> <out-dir> [max-shots]` takes one screenshot per scroll step and saves contact sheets (`sheet*.jpg`), the visible text, the page controls and the page's code. Its first lines list the options: phone view, film strip of a transition, time limit. Read the sheets before you judge, and delete the folder when done. To learn how a feature is built, read its code, and keep evidence apart from guesses (the REA habit: github.com/morluto/rea).

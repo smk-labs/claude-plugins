@@ -75,8 +75,8 @@
     {
       "name": "form-serves-content",
       "source": "./form-serves-content",
-      "description": "Data-led page design where the form makes the facts clear and trusted: track records, investor pages, reports, data stories. Emphasis is made with design, never more words. Includes a page walker that scrolls a reference site step by step and saves screenshots, contact sheets and text.",
-      "version": "1.0.1",
+      "description": "Two design skills. showpiece: outstanding, client-specific websites, from one short interview and real reference sites to several bold ideas, the strongest taken all the way and judged against the best. form-serves-content: data-led pages where the form makes the facts clear and trusted. Both use a page walker that scrolls a site step by step, on desktop or phone, and saves contact sheets, film strips of transitions, the text and the page's code.",
+      "version": "1.1.0",
       "category": "visual"
     },
     {
