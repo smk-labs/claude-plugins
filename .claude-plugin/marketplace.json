@@ -75,8 +75,8 @@
     {
       "name": "form-serves-content",
       "source": "./form-serves-content",
-      "description": "Two design skills. showpiece: outstanding, client-specific websites, from one short interview and real reference sites to several bold ideas, the strongest taken all the way and judged against the best. form-serves-content: data-led pages where the form makes the facts clear and trusted. Both use a page walker that scrolls a site step by step, on desktop or phone, and saves contact sheets, film strips of transitions, the text and the page's code.",
-      "version": "1.1.0",
+      "description": "Two design skills. showpiece: websites, shops and themes that are outstanding at what they are for, from one open question about the goal and real reference sites to a result judged against the best. form-serves-content: data-led pages where the form makes the facts clear and trusted. Both use a page walker that scrolls a site step by step, on desktop or phone, and saves contact sheets, film strips of transitions, the text and the page's code.",
+      "version": "1.2.0",
       "category": "visual"
     },
     {
