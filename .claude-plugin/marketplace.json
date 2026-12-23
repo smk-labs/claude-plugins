@@ -94,6 +94,13 @@
       "category": "thinking"
     },
     {
+      "name": "harness-principles",
+      "source": "./harness-principles",
+      "description": "Principles for building agents and harnesses around frontier models: decide less for the model, hand it the levers, put safety in the environment, and let evals decide. Read before writing, reviewing or cutting a system prompt, tool set, skill, memory scheme, subagent split or eval.",
+      "version": "1.0.0",
+      "category": "thinking"
+    },
+    {
       "name": "backlog-md",
       "source": {
         "source": "github",

@@ -100,6 +100,7 @@ Removing the marketplace uninstalls every plugin that came from it.
 | --- | --- |
 | **daily-tools** | Persian-first helpers: swarm QA campaigns, copy-ready prompt writing, light multi-agent research, plain-language how-to guides, and a one-word resume command. |
 | **principles-first** | First-principles and design-thinking checks for product and architecture calls. Built to run before scope is added, not after. |
+| **harness-principles** | Principles for building agents and harnesses around frontier models: decide less for the model, hand it the levers, put safety in the environment, and let evals decide. With the evidence behind them and a list of smells to review against. |
 | **backlog-md** | Backlog.md task management as a plugin: MCP server, hooks, and a skill that imports messy docs into a clean backlog. |
 
 ### Packaged from others
