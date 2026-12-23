@@ -20,6 +20,8 @@ description: Design data-led pages (track records, investor pages, reports, data
 - Trust details: "How to read this", sources, footnotes, method, "last updated", downloadable data, honest limits.
 - A paper-white background, one serif voice, mono type for numbers, and color only where it means something.
 
+**Inspiration, not a template:** [Your thoughts on AI](https://www.anthropic.com/institute/your-thoughts-on-ai/), a near-perfect example: minimal and clean, yet stunning. One quote fills the screen, the view pulls back to a wall of quotes, then to a globe made of dots. Dots scatter and gather into each chapter's drawing (doors AI opened or closed, a fenced garden of what people want to protect) and end as a crowd of people. One material, one idea, a near-white page, and the breathtaking moment is itself the fact: half a million voices. Bring that ambition and find what your own content could become; don't copy its look.
+
 **Never:** scroll hijacking, motion as decoration, numbers without a source, slogans, stock photos, or content that is visible only through animation. Everything must work with motion off and on a phone.
 
 **Build:** plain HTML, CSS and SVG, CSS scroll-driven animations and a little JS. Add a library only if it saves real work.
