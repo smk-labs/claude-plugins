@@ -10,11 +10,11 @@ description: >-
 
 # Showpiece
 
-**Goal:** a website that is outstanding at what it is for, judged against the best of its kind. Calm, minimal, and finished to a level people notice without knowing why.
+**Goal:** a website that makes its owner stop and say wow, and that is outstanding at what it is for. Calm, minimal and polished is the ground it stands on, not the achievement.
 
-**What outstanding means comes from the purpose.** At one end, a brand or campaign site lives on one unforgettable idea that only this client could own. At the other, a theme or template must suit everyone: there the quality is versatility and polish, plus a few extras people are delighted to find and can switch off, and a strong personality of its own would be a fault. Most work sits somewhere between. Decide where before anything else, and say so.
+**What outstanding means comes from the purpose.** At one end, a brand or campaign site lives on one unforgettable idea that only this client could own. At the other, a theme or template must suit everyone: there the wow must come out of whatever each client puts in, so it works for all of them. Being general is a harder brief, never a reason to be plain. Most work sits somewhere between. Decide where before anything else, and say so.
 
-**Why this exists:** left alone, AI redesigns plateau. The first idea is safe, the hours go into polishing it, and each version is compared only with the one before. So here the risk is timidity, not excess. You have the owner's permission, their time and every tool; the only thing you owe first is to understand what they want.
+**Why this exists:** left alone, AI redesigns plateau. The first idea is safe, the hours go into polishing it, and each version is compared only with the one before. This skill's own first test (December 2026) ended there too: three hours gave a sensible, well-tested shop that its owner called "pretty ok" and liked slightly less than a run without the skill. The design was settled in the first hour, inside the production code, and the rest went into correctness. So here the risk is timidity, not excess. You have the owner's permission, their time and every tool; the only thing you owe first is to understand what they want.
 
 ## Agree once, then go
 
@@ -22,7 +22,7 @@ Read what exists first: the brand, the site, the repo, past conversations. Then 
 
 Answer with your reading of it in a few lines: the purpose, who it is for, what they should feel and do, what it must never become, and what you chose for everything they left open (languages, boldness, time). Add a handful of real sites, each with what you would take from it, since people recognise what they want faster than they describe it. Ask something more only when two readings would lead to two different sites.
 
-Keep it in a short `BRIEF.md` in the project, with the owner's own words on top. Their yes, or "go", is the only gate. After it, decide everything yourself until there is something worth seeing; only spending money, publishing and deleting still need a question. If their reaction shows you misread the purpose, fix the brief first, then the design.
+Keep it in a short `BRIEF.md` in the project, with the owner's own words on top. Write down what would amaze them, not only the limits: every "never" you add on their behalf costs ambition, so keep only those they would defend. Their yes, or "go", is the only gate. After it, decide everything yourself; only spending money, publishing and deleting still need a question. If their reaction shows you misread the purpose, fix the brief first, then the design.
 
 ## Find the right company
 
@@ -40,15 +40,16 @@ Put the boldness where the purpose wants it, in one place or in the finish and t
 
 ## Go far
 
-- **Wide before deep.** Try several ideas that differ in the idea itself, not in the palette, each as a real page with its key moment working, because an idea can't be judged from a description. Separate agents help here, as each thinks better without seeing the others: give them the brief and the owner's picks, not your favourite.
-- **Then all the way.** Put the remaining time into the strongest one: the moments between states, the phone as its own design, loading, empty, errors, the small detail someone will notice on the third visit. Type, spacing and light deserve as much care as the big moment.
+- **The moment first.** Before any full page, build the ten seconds that would make the owner stop. Try several, each from a different idea and not a different palette, as loose standalone prototypes outside the product's code, where nothing has to be correct yet and anything can be thrown away. Work in motion and touch from the first sketch; a still picture or a description can't show whether it is alive. Separate agents help, as each thinks better without seeing the others: give them the goal and the owner's words, not your idea.
+- **Show it early.** Put the moments on one page the owner can open on their phone, and ask only which one stops them. Keep going with the strongest while they look. "Pretty ok" means no: take another idea instead of improving that one.
+- **Then all the way.** Carry the moment that won through the whole site: the states between, the phone as its own design, loading, empty, errors, the small detail someone will notice on the third visit. Type, spacing and light deserve as much care as the big moment. Edge cases, tests and code review come after the owner is moved, in time of their own.
 - **When progress slows, change the question.** Another round of polish is the plateau. Ask what the best of the owner's picks would do here that ours doesn't, rebuild the weakest part from nothing, or go back to another idea.
 - **Use the time agreed.** Set yourself targets that would impress the owner, and write in `BRIEF.md` what you tried, what you learned and what is next, so a later session continues instead of restarting.
 - **Small-change rules are off here.** Ponytail, "smallest diff" and "no new dependencies" work against this goal, so using this skill suspends them for the design work. Agents you start get those rules injected again, so tell them too. Safety, privacy and the project's own conventions still hold.
 
 ## Judge with fresh eyes
 
-Judge the running page, moving, on phone and desktop; code and memory both flatter. Then give a new agent the brief and unlabelled contact sheets of ours among the owner's picks, and ask which is weakest and why, and what the idea is. You are done when ours holds its place in that company, the judge can say what it is for and what makes it special without being told, and someone in a hurry can still do what they came for.
+Judge the running page, moving, on phone and desktop; code and memory both flatter. Then give a new agent the brief and unlabelled contact sheets of ours among the owner's picks, and ask which is weakest and why, and what the idea is. The middle of that list is a miss, however good the company. You are done when ours is among the ones the judge would show a friend, the judge can say what it is for and what makes it special without being told, and someone in a hurry can still do what they came for.
 
 Last, check what beauty tends to break: reduced motion, keyboard, contrast, a mid-range phone, the first seconds of loading, real content in every language the site speaks. Use real, licensed photos (the `getpix` plugin) unless the owner wants otherwise. A server without a graphics card draws 3D slowly, so it can show you a picture but not smoothness; say so and ask the owner to try it on a phone.
 
